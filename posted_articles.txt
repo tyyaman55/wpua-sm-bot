@@ -76,3 +76,4 @@ en:Bible errata
 en:Kingman Reef
 en:Fire photography
 en:Supermarioland
+en:Green Boots
