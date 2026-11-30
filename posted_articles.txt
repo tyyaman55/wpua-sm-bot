@@ -77,3 +77,4 @@ en:Kingman Reef
 en:Fire photography
 en:Supermarioland
 en:Green Boots
+en:John Frum
