@@ -79,3 +79,4 @@ en:Supermarioland
 en:Green Boots
 en:John Frum
 en:Schizophrenic number
+en:United Nations–administered West New Guinea
