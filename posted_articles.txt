@@ -82,3 +82,4 @@ en:Schizophrenic number
 en:United Nations–administered West New Guinea
 en:San zhi xiao zhu
 en:Whitespace (programming language)
+en:Meow the Jewels
