@@ -84,3 +84,4 @@ en:San zhi xiao zhu
 en:Whitespace (programming language)
 en:Meow the Jewels
 en:Resignation from the House of Commons of the United Kingdom
+en:Yuri Knorozov
