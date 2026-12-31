@@ -108,3 +108,4 @@ en:Lloyds Bank coprolite
 en:Gingerdead Man vs. Evil Bong
 en:S.M. (patient)
 en:Unsinkable Sam
+en:Look-and-say sequence
